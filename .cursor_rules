@@ -1,0 +1,97 @@
+project: Citizenship App
+description: >
+  A mobile-first application for civic engagement through gamified AR experiences.
+  The app enables users to complete social and environmental missions triggered by scanning AR codes
+  placed in real-world locations. Developed for social impact with reward mechanisms and real-time feedback.
+
+goals:
+  - Promote civic awareness and responsibility.
+  - Use gamification to encourage behavior change and participation.
+  - Leverage AR to bridge digital and physical community action.
+  - Offer incentives and real rewards through public-private partnerships.
+  - Provide scalable and multilingual access across African cities.
+
+team_roles:
+  - Product Owner: Defines features and stakeholders' needs.
+  - Frontend Developer: Builds mobile UI in React Native with AR integrations.
+  - Backend Developer: Manages APIs, auth, and mission storage.
+  - Game Designer: Implements game mechanics, levels, and reward logic.
+  - DevOps Engineer: Handles deployment, CI/CD, notifications.
+  - UX/UI Designer: Crafts engaging, intuitive, culturally-rooted interfaces.
+  - Admin Dashboard Developer: Creates management panel for missions and users.
+
+tech_stack:
+  frontend:
+    - React Native
+    - Expo
+    - AR.js or Vuforia (SDK)
+    - Tailwind CSS with NativeWind
+  backend:
+    - Node.js with Express.js
+    - MongoDB or PostgreSQL (GeoJSON for location support)
+    - Firebase Auth or OAuth2
+    - Socket.IO for real-time features
+  admin_panel:
+    - Next.js or Vue.js with Vuetify
+  deployment:
+    - Docker + GitHub Actions
+    - AWS/GCP/DigitalOcean
+    - OneSignal for push notifications
+
+features:
+  - AR scanner for QR/AR codes.
+  - Contextual mission triggering.
+  - Reward engine with XP, badges, leaderboard.
+  - User profiles with mission history.
+  - Interactive map with nearby missions.
+  - Admin interface for task creation, validation, analytics.
+
+game_design:
+  frameworks:
+    - Octalysis (ownership, empowerment, scarcity, social influence)
+    - Narrative design with linear, open-ended and open-world quests.
+  mechanics:
+    - Scan-to-play
+    - Location-based challenges
+    - Time-limited missions
+    - Experience points and levels
+    - Rewards (digital and physical)
+
+rules:
+  coding:
+    - Follow modular architecture for scalability.
+    - Separate AR logic from mission logic.
+    - Use environment variables for credentials.
+    - All components must be responsive and support RTL (right-to-left) when localized.
+  git:
+    - Use `feat/`, `fix/`, `chore/` prefixes.
+    - All features must go through PR and code review.
+    - Feature branches must be linked to Notion/Trello task IDs.
+  testing:
+    - Unit tests for all components.
+    - Manual QA flows for AR interactions and GPS triggers.
+  security:
+    - No PII stored unencrypted.
+    - Respect GDPR; include user opt-in.
+    - Admin access only through RBAC roles.
+
+collaboration:
+  - Daily check-ins on progress and blockers.
+  - Weekly feature demos.
+  - Continuous integration on main branch.
+  - Stakeholders consulted before launching new city-based missions.
+
+dependencies:
+  - OpenCV or ARToolkit (if AR.js/Vuforia insufficient)
+  - Google Maps API or OpenStreetMap
+  - Firebase/OneSignal for notifications
+  - Sentry for error monitoring
+
+milestones:
+  - MVP: AR scan + basic missions + rewards + leaderboard.
+  - v1: Admin dashboard, city-based scaling, push notifications.
+  - v2: Advanced analytics, community challenge system, multilingual rollout.
+
+localization:
+  - Support English, French, and optionally local dialects.
+  - Use i18n libraries for both frontend and backend messages.
